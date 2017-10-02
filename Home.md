@@ -23,4 +23,4 @@ Alpaca-Spa :   http://www.tkc8.com
 
 [定时任务](五、php实现定时任务)
 
-[WebSocket](六、pWebSocket)
+[WebSocket](六、WebSocket)
